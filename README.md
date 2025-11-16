@@ -101,7 +101,7 @@ I am a backend-focused software engineer with strong expertise in designing, arc
 
 <h3 align="left">GitHub Stats:</h3>
 
-![Saeid's GitHub stats](https://github-readme-stats.vercel.app/api?username=SaeidJavadi&show_icons=true&theme=radical&include_all_commits=true&count_private=true)
+![Saeid's GitHub stats](https://github-readme-stats.vercel.app/api?username=SaeidJavadi&show_icons=true&theme=radical)
 
 ---
 
