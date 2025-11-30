@@ -79,14 +79,16 @@ I am a backend-focused software engineer with strong expertise in designing, arc
 <img src="https://www.vectorlogo.zone/logos/qtio/qtio-icon.svg" width="26" height="26" title="Qt / PyQt"/>
 <!-- Docker -->
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="26" height="26"/>
-<!-- Kubernetes -->
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="26" height="26" title="Kubernetes"/>
+<!-- Bootstrap -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="26" height="26" title="Bootstrap"/>
 <!-- Linux -->
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="26" height="26"/>
 <!-- PostgreSQL -->
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="26" height="26"/>
 <!-- Nginx -->
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="26" height="26"/>
+<!-- MongoDB -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="26" height="26"/>
 <!-- Postman -->
 <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="26" height="26"/>
 <!-- Git -->
@@ -94,7 +96,9 @@ I am a backend-focused software engineer with strong expertise in designing, arc
 <!-- HTML5 -->
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="26" height="26"/>
 <!-- Redis -->
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="26" height="26"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="26" height="26"/>
+<!-- Selenium -->
+<img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" width="26" height="26"/>
 </p>
 
 ---
