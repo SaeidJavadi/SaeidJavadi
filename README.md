@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Saeid Javadi</h1>
-<h3 align="center">Python Developer • DevOps Engineer</h3>
+<h3 align="center">Python Developer • Backend Engineer</h3>
 
 <p align="left">
 I am a backend-focused software engineer with strong expertise in designing, architecting, and maintaining reliable, high-performance server-side systems. My work centers on building scalable RESTful APIs using Django, Flask, and FastAPI—always following clean code principles, maintainable architecture, and real-world problem solving.
 </p>
 
 <p align="left">
-🐧 I have extensive hands-on experience working in Linux environments and implementing DevOps practices such as Docker containerization, CI/CD automation, infrastructure provisioning, and secure deployment workflows.
+🐧 I have extensive hands-on experience working in Linux environments and building robust server-side applications that serve production-scale workloads.
 </p>
 
 <p align="left">
@@ -22,7 +22,6 @@ I am a backend-focused software engineer with strong expertise in designing, arc
 <h3>🔭 What I'm working on:</h3>
 <ul>
   <li>High-performance backend systems</li>
-  <li>Automation and DevOps tooling</li>
   <li>Python utility and desktop applications</li>
 </ul>
 
@@ -30,18 +29,16 @@ I am a backend-focused software engineer with strong expertise in designing, arc
 <ul>
   <li>Microservices and distributed architectures</li>
   <li>Advanced CI/CD pipelines</li>
-  <li>Vue3.js & PWA (frontend fundamentals)</li>
 </ul>
 
 <h3>👯 Looking to collaborate on:</h3>
 <ul>
   <li>Backend services and API-driven platforms</li>
   <li>Automation and workflow optimization tools</li>
-  <li>DevOps + Python integrations</li>
 </ul>
 
 <h3>💬 Ask me about:</h3>
-<p><b>Python, Django, Flask, FastAPI, REST APIs, Linux, DevOps, Docker</b></p>
+<p><b>Python, Django, Flask, FastAPI, REST APIs, Linux, Docker</b></p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
